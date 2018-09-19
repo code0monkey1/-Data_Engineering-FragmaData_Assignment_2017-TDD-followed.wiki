@@ -1,10 +1,6 @@
 Welcome to the FragmaData_Assignment_2017-TDD-followed wiki!
 
-# FragmaData_2017_Assignment_Movies
-
 -----------------------------------------------
-
-
 SUMMARY
 ================================================================================
 
